@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Habit streak</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&family=Space+Grotesk:wght@600;700&family=JetBrains+Mono&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>Habit streak</h1>
+  <p id="status" role="status">Loading your habits…</p>
+  <ul id="list"></ul>
+  <label class="lbl" for="name">New habit</label>
+  <form id="form">
+    <input id="name" maxlength="60" required placeholder="Read 10 pages" aria-label="New habit" autocomplete="off">
+    <button class="add" id="add" disabled>Add habit</button>
+  </form>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
